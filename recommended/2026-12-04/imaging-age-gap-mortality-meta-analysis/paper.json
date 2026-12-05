@@ -1,0 +1,11 @@
+{
+  "id": "imaging-age-gap-mortality-meta-analysis",
+  "title": "Imaging-based biological age gap and risk of mortality and incident diseases: a systematic review and meta-analysis",
+  "authors": ["Shuangyu Li", "Boyi Wang", "Enuo CUI", "Danyang Zhang", "Lijun Jin", "Huan Wang", "Yan Zhang", "Wei Li", "沙宪政", "Juan Su", "Xiran Jiang"],
+  "venue": "npj Digital Medicine",
+  "year": 2026,
+  "source": "OpenAlex",
+  "url": "https://doi.org/10.1038/s41746-026-03472-x",
+  "abstract": "Artificial intelligence-derived imaging ageing clocks enable estimation of biological ageing from medical images. Yet meta-analytic quantification of the associations between imaging age gaps and both mortality and incident age-related diseases across multiple organs remains lacking. This study synthesised 40 eligible reports, of which 21 contributed to the meta-analysis. Meta-analyses showed that each 5-year increase in imaging age gap was associated with a higher hazard of all-cause mortality (HR 1.31, 95% CI 1.19–1.44), although heterogeneity was substantial (I ² = 96.3%), with organ type and sample size contributing to heterogeneity. For cancer-specific mortality, the pooled HR was 1.06 (95% CI 0.96–1.18). Higher imaging age gaps were associated with incident dementia, stroke, heart failure, diabetes and hypertension, but not Parkinson’s disease. Imaging age gaps may support non-invasive risk stratification and long-term health management, but clinical translation requires standardisation, diverse external validation, interpretability, and evidence of clinical utility and equity.",
+  "axes": ["기관 간 일반화", "임상 활용성 근거"]
+}
