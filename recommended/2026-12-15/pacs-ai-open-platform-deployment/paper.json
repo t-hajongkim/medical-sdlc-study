@@ -1,0 +1,11 @@
+{
+  "id": "pacs-ai-open-platform-deployment",
+  "title": "Lessons learned from deploying imaging AI with the open PACS-AI platform",
+  "authors": ["Samuel Kadoury", "Julie Hussin", "Pascal Thériault-Lauzier", "Laurent Létourneau‐Guillon", "Rob Lewis", "Adam McArthur", "Gordon J. Harris", "Houda Bahig", "Pierre-Luc Déziel", "Jay Kshirsagar", "Jacob L. Jaremko", "Julien Cohen‐Adad"],
+  "venue": "npj Digital Medicine",
+  "year": 2026,
+  "source": "OpenAlex",
+  "url": "https://doi.org/10.1038/s41746-026-03577-3",
+  "abstract": "We describe imaging-AI deployment across six institutions using PACS-AI, an open, self-hosted platform. Integration, resource planning and feedback capture remain constraints alongside model validation. At one center, nine angiography models ran in the background, with expected finite quantitative outputs present in 7360 of 7875 model jobs (93.5%) across 2743 studies. Publishing model-specific readiness and distinguishing operational feasibility from clinical authorization are governance practices; effects on patient outcomes remain unestablished.",
+  "axes": ["기관 간 일반화", "임상 활용성 근거"]
+}
