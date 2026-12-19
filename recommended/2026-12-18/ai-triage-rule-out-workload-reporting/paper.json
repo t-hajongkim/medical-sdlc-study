@@ -1,0 +1,17 @@
+{
+  "id": "ai-triage-rule-out-workload-reporting",
+  "title": "Workload saved by AI triage and rule-out tools: a cross-domain analysis and prevalence-anchored reporting standard",
+  "authors": [
+    "Koichiro Yuji",
+    "Wakako Yuji"
+  ],
+  "venue": "npj Digital Medicine",
+  "year": 2026,
+  "source": "OpenAlex",
+  "url": "https://doi.org/10.1038/s41746-026-03711-1",
+  "abstract": "AI triage and rule-out tools remove cases from human review but report the resulting offload in incompatible currencies. Harmonising five tools across four clinical domains, we separate safe offload (19.6–67.9 evaluations averted per 100 processed) from false-negative offload, the cases wrongly removed, which made up 0–5.9% of everything removed (none observed in one tool) and is reported inconsistently. We propose a prevalence-anchored, safety-paired reporting standard.",
+  "axes": [
+    "임상 활용성 근거",
+    "유병률 기반 보고"
+  ]
+}
