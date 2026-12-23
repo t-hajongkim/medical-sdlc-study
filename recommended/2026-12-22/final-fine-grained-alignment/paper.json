@@ -1,0 +1,11 @@
+{
+  "id": "final-fine-grained-alignment",
+  "title": "FinAl: Fine-grained Alignment for Detail-Preserving Medical Vision-Language Pretraining",
+  "authors": ["Jongsu Youn", "Dongyoung Lee", "JaeHyeong Bae", "Sang-Il Choi", "Sangtae Choi", "Dae Ung Jo", "Jongwon Choi"],
+  "venue": "NeurIPS",
+  "year": 2026,
+  "source": "arXiv",
+  "url": "http://arxiv.org/abs/2612.08819v1",
+  "abstract": "We present FinAl, a medical vision-language pretraining (VLP) framework for preserving fine-grained clinical information such as disease severity. Hard one-hot image-report supervision does not explicitly encode graded relationships among clinically related non-paired samples. FinAl converts within-batch similarity rankings of structured radiology reports into soft targets for global image-text alignment, assigning graded target probabilities to non-paired samples without requiring severity annotations during pretraining. We combine this objective with local alignment and adapt the global prediction temperature according to disagreement between image-image and report-report similarity rankings. In zero-shot severity grading on EdemaSeverity and three CAD-Chest subsets, FinAl achieves the lowest mean absolute error and highest quadratic weighted kappa among the compared models. FinAl also shows gains in severity-aware retrieval and frozen-encoder linear probing while remaining competitive on category-level retrieval.",
+  "axes": ["영상-판독문 정렬"]
+}
