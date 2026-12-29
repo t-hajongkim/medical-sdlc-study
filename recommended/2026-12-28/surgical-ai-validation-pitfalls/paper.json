@@ -1,0 +1,11 @@
+{
+  "id": "surgical-ai-validation-pitfalls",
+  "title": "Current validation practice undermines surgical AI development",
+  "authors": ["Annika Reinke", "Z. Li", "Minu Dietlinde Tizabi", "Pascaline André", "Marcel Knopp", "Mika M. Rother", "Ines Prata Machado", "Maria S. Altieri", "Deepak Alapatt", "Sophia Bano", "Sebastian Bodenstedt", "Oliver Burgert"],
+  "venue": "Nature Biomedical Engineering",
+  "year": 2026,
+  "source": "OpenAlex",
+  "url": "https://doi.org/10.1038/s41551-026-01841-1",
+  "abstract": "Surgical data science (SDS) is rapidly advancing, yet clinical adoption of artificial intelligence (AI) in surgery remains limited, with inadequate validation as an important contributing factor. Existing validation practices often neglect the temporal and hierarchical structure of intraoperative videos, yielding misleading or clinically irrelevant results. We introduce a comprehensive catalogue of validation pitfalls in AI-based surgical video analysis, derived from a multistage Delphi process with 92 international experts. Pitfalls span three categories: (1) data, (2) metric selection/configuration and (3) aggregation and reporting. A systematic review of surgical AI papers reveals that these pitfalls are widespread. Experiments on surgical video datasets show that ignoring temporal and hierarchical data structures can understate uncertainty, obscure critical failure modes and alter algorithm rankings. To address these shortcomings, we provide compiled consensus-based best practices. Together, this work provides an evidence-based framework for rigorous validation of surgical video analysis algorithms, guiding benchmarking, reporting, regulatory review and clinical translation.",
+  "axes": ["평가·모니터링 설계"]
+}
