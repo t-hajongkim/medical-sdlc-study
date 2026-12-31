@@ -1,0 +1,11 @@
+{
+  "id": "counterfactual-decoding-medical-vlm",
+  "title": "Clinically admissible counterfactual decoding for hallucination-robust medical vision–language models",
+  "authors": ["Dwarikanath Mahapatra", "Abhijit Das", "Sudipta Singha Roy", "Behzad Bozorgtabar", "Imran Razzak", "Mauricio Reyes"],
+  "venue": "Medical Image Analysis",
+  "year": 2026,
+  "source": "OpenAlex",
+  "url": "https://doi.org/10.1016/j.media.2026.104411",
+  "abstract": "",
+  "axes": ["영상·출력 신뢰성", "시각-언어 판독 보조"]
+}
