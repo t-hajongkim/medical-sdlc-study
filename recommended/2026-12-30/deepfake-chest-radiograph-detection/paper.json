@@ -1,0 +1,11 @@
+{
+  "id": "deepfake-chest-radiograph-detection",
+  "title": "Detection of Artificial Intelligence-Generated “Deepfake” Chest Radiographs",
+  "authors": ["Preetham Bachina", "Aditya Kukarni", "Ammar Ahmed Pallikonda Latheef", "Jacob M. Luber", "Pritam Mukherjee", "Paul Hyunsoo Yi"],
+  "venue": "Radiology",
+  "year": 2026,
+  "source": "OpenAlex",
+  "url": "https://doi.org/10.1148/radiol.261233",
+  "abstract": "",
+  "axes": ["영상·출력 신뢰성"]
+}
