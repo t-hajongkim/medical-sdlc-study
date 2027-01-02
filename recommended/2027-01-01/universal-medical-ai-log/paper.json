@@ -1,0 +1,27 @@
+{
+  "id": "universal-medical-ai-log",
+  "title": "A universal log for medical AI",
+  "authors": [
+    "Ayush Noori",
+    "Aaron E. Boussina",
+    "Hai Ho Bich",
+    "James T. Anibal",
+    "Julia Maslinski",
+    "Manuel Burger",
+    "Martin Faltys",
+    "Adam M. Rodman",
+    "Alan Karthikesalingam",
+    "Alessandro Blasimme",
+    "Annelia Itwaru",
+    "Ben Kaplan"
+  ],
+  "venue": "Nature",
+  "year": 2026,
+  "source": "OpenAlex",
+  "url": "https://doi.org/10.1038/s41586-026-11510-7",
+  "abstract": "",
+  "axes": [
+    "배포·감사 거버넌스",
+    "배포 후 감시"
+  ]
+}

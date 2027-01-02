@@ -1,0 +1,27 @@
+{
+  "id": "sustainable-medical-ai-implementation-ecosystem",
+  "title": "A framework for building a sustainable ecosystem for medical AI implementation in healthcare institutes",
+  "authors": [
+    "Junxian Hong",
+    "An Ran Ran",
+    "Dian Zeng",
+    "范泽月",
+    "Shixin Lai",
+    "Dinesh Visva Gunasekeran",
+    "Jiamin Wu",
+    "Qian Di",
+    "Yue Qiu",
+    "Lisa J. Keay",
+    "Kevin D. Frick",
+    "Alexander W Carter"
+  ],
+  "venue": "npj Digital Medicine",
+  "year": 2026,
+  "source": "OpenAlex",
+  "url": "https://doi.org/10.1038/s41746-026-03733-9",
+  "abstract": "Implementation of medical artificial intelligence (AI) remains limited by technical limitations and health-system constraints. We suggest a 7Ps framework-People, Product, Platform, Process, Payment, Partnership, and Policy-to guide institutional decisions across five AI lifecycle stages: design, development, validation, deployment, and surveillance. We conducted a scoping review of clinical AI deployment studies and mapped the 7Ps to these studies, highlighting that evidence remained limited on sustained clinical use.",
+  "axes": [
+    "배포·감사 거버넌스",
+    "기관·하위군 일반화"
+  ]
+}
